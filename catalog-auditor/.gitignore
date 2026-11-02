@@ -1,0 +1,14 @@
+# Environment variables & secrets
+.env
+*.env
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node / React
+node_modules/
+dist/
